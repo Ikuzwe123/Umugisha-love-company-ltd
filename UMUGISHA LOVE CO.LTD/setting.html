@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>settings</title>
+  <style>
+     body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+  }
+
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .profile-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+
+  #profile-pic:hover {
+    border-color: #fafbfc;
+  }
+  #upload-input {
+    display: none;
+  }
+  .upload-label {
+    margin-top: 8px;
+    padding: 4px 8px;
+    background-color: #f2f3f4;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+
+  .upload-label:hover {
+    background-color: #0952e6;
+  }
+  nav {
+    display: flex;
+    background-color: #2eed08;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #48f404;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #280ef2;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  .box {
+    background-color: #f2f3f4;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .box h3 {
+    margin: 10px 0 5px 0;
+  }
+
+  .box p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+  }
+  @media(max-width: 900px){
+    .container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media(max-width: 600px){
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      transition: all 0.3s ease;
+      background-color: #ffffff;
+      font-size: 16px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    #settingsBtn {
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    main {
+      margin-top: 20px;
+    }
+
+   
+    .settings-panel {
+      position: fixed;
+      top: 10%;
+      right: 20px;
+      width: 400px;
+      max-height: 80%;
+      overflow-y: auto;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border-radius: 8px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    #closeSettings, #resetPrefs, #updateCredentials {
+      margin-top: 20px;
+      padding: 8px;
+      cursor: pointer;
+    }
+    #resetPrefs {
+      background-color: #e74c3c;
+      color: #fff;
+      border: none;
+      margin-left: 10px;
+    }
+    #updateCredentials {
+      background-color: #3498db;
+      color: #fff;
+      border: none;
+      margin-left: 10px;
+    }
+
+    
+    .section-title {
+      margin-top: 15px;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 24px;
+      margin-left: 10px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: #ccc;
+      transition: .4s;
+      border-radius: 24px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .4s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #4CAF50;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(26px);
+    }
+
+    
+    #togglePassword {
+      margin-top: 5px;
+      font-size: 0.9em;
+      cursor: pointer;
+      color: #007bff;
+    }
+
+    
+    .user-update-section {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #e0e0e0;
+      border-radius: 6px;
+    }
+
+  </style>
+
+</head>
+<body>
+
+<header>
+  <div class="profile-upload">
+    <img id="profile-pic" src="company.jpg" alt="Profile Picture" />
+  </div>
+  <nav>
+  <a href="home.html" >Home</a>
+  <a href="services.html">Our Services</a>
+  <a href="aboutus.html">About Us</a>
+  <a href="contactUs.html">Contact Us</a>
+  <a href="setting.html">Settings</a>
+</nav>
+</header>
+</head>
+<body>
+  <header>
+  <h1>My Website</h1>
+    <button id="settingsBtn">Settings</button>
+  </header>
+
+  <div id="settingsPanel" class="settings-panel hidden">
+    <h2>UMUGISHA LOVE TEA COMPANY Ltd</h2>
+    <label for="bgColor">Background Color:</label>
+    <input type="color" id="bgColor" /> 
+
+    <label for="fontSize">Font Size:</label>
+    <input type="range" id="fontSize" min="12" max="30" /><br><br>
+
+    <label for="fontFamily">Font Family:</label>
+    <select id="fontFamily">
+      <option value="Arial, sans-serif">Arial</option>
+      <option value="'Times New Roman', serif">Times New Roman</option>
+      <option value="'Courier New', monospace">Courier New</option>
+      <option value="Georgia, serif">Georgia</option>
+    </select>
+<br><br>
+    <div class="section-title">Login Settings</div>
+  
+    <label>
+      Enable Login
+      <label class="switch">
+        <input type="checkbox" id="enableLogin" />
+        <span class="slider"></span>
+      </label>
+    </label>
+    <div id="loginFields" style="margin-left:20px; display:none;">
+      <label for="username">Username:</label>
+      <input type="text" id="username" placeholder="Enter username" />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter password" />
+      <span id="togglePassword">Show Password</span>
+
+      <div class="user-update-section">
+        <h4>Change Username & Password</h4>
+        <label for="newUsername">New Username:</label>
+        <input type="text" id="newUsername" placeholder="New username" />
+
+        <label for="newPassword">New Password:</label>
+        <input type="password" id="newPassword" placeholder="New password" />
+        <span id="toggleNewPassword">Show New Password</span>
+
+        <button id="updateCredentials">Update Credentials</button>
+      </div>
+    </div>
+
+
+    <label>
+      Allow Account Creation
+      <label class="switch">
+        <input type="checkbox" id="allowAccountCreation" />
+        <span class="slider"></span>
+      </label>
+    </label><br>
+
+    
+    <div class="section-title">Theme Customization</div>
+    <label for="themeColor">Theme Color:</label>
+    <input type="color" id="themeColor" /><br>
+
+    <label for="borderRadiusRange">Border Radius (UI elements):</label>
+    <input type="range" id="borderRadiusRange" min="0" max="20" /><br><br>
+
+    <button id="saveSettings">Save Settings</button><br>
+    <button id="resetPrefs">Reset Preferences</button><br>
+    <button id="closeSettings">Close</button><br>
+  </div>
+
+  <script>
+    
+    const settingsBtn = document.getElementById('settingsBtn');
+    const settingsPanel = document.getElementById('settingsPanel');
+    const closeSettingsBtn = document.getElementById('closeSettings');
+    const saveSettingsBtn = document.getElementById('saveSettings');
+    const resetPrefsBtn = document.getElementById('resetPrefs');
+
+    const bgColorInput = document.getElementById('bgColor');
+    const fontSizeInput = document.getElementById('fontSize');
+    const fontFamilySelect = document.getElementById('fontFamily');
+
+    const enableLoginCheckbox = document.getElementById('enableLogin');
+    const loginFieldsDiv = document.getElementById('loginFields');
+    const usernameInput = document.getElementById('username');
+    const passwordInput = document.getElementById('password');
+    const togglePasswordSpan = document.getElementById('togglePassword');
+
+    const newUsernameInput = document.getElementById('newUsername');
+    const newPasswordInput = document.getElementById('newPassword');
+    const toggleNewPasswordSpan = document.getElementById('toggleNewPassword');
+    const updateCredentialsBtn = document.getElementById('updateCredentials');
+
+    const allowAccountCreationCheckbox = document.getElementById('allowAccountCreation');
+
+    const themeColorInput = document.getElementById('themeColor');
+    const borderRadiusRange = document.getElementById('borderRadiusRange');
+
+    
+ enableLoginCheckbox.addEventListener('change', () => {
+      loginFieldsDiv.style.display = enableLoginCheckbox.checked ? 'block' : 'none';
+    });
+
+  
+    togglePasswordSpan.addEventListener('click', () => {
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        togglePasswordSpan.textContent = 'Hide Password';
+      } else {
+        passwordInput.type = 'password';
+        togglePasswordSpan.textContent = 'Show Password';
+      }
+    });
+
+    
+    toggleNewPasswordSpan.addEventListener('click', () => {
+      if (newPasswordInput.type === 'password') {
+        newPasswordInput.type = 'text';
+        toggleNewPasswordSpan.textContent = 'Hide New Password';
+      } else {
+        newPasswordInput.type = 'password';
+        toggleNewPasswordSpan.textContent = 'Show New Password';
+      }
+    });
+
+    
+    document.getElementById('settingsBtn').addEventListener('click', () => {
+      settingsPanel.classList.remove('hidden');
+      loadPreferences();
+    });
+
+    document.getElementById('closeSettings').addEventListener('click', () => {
+      settingsPanel.classList.add('hidden');
+    });
+
+    document.getElementById('saveSettings').addEventListener('click', () => {
+      localStorage.setItem('backgroundColor', bgColorInput.value);
+      localStorage.setItem('fontSize', fontSizeInput.value);
+      localStorage.setItem('fontFamily', fontFamilySelect.value);
+      localStorage.setItem('themeColor', themeColorInput.value);
+      localStorage.setItem('borderRadius', borderRadiusRange.value);
+
+      localStorage.setItem('enableLogin', enableLoginCheckbox.checked);
+      localStorage.setItem('username', usernameInput.value);
+      localStorage.setItem('password', passwordInput.value);
+      localStorage.setItem('allowAccountCreation', allowAccountCreationCheckbox.checked);
+
+      alert('Settings saved!');
+    });
+
+   
+    document.getElementById('resetPrefs').addEventListener('click', () => {
+      localStorage.clear();
+      alert('Preferences reset! Reload the page.');
+    });
+
+    document.getElementById('updateCredentials').addEventListener('click', () => {
+      const newUser = newUsernameInput.value.trim();
+      const newPass = newPasswordInput.value.trim();
+      if (newUser && newPass) {
+        localStorage.setItem('username', newUser);
+        localStorage.setItem('password', newPass);
+        alert('Username and password updated!');
+       
+        usernameInput.value = newUser;
+        passwordInput.value = newPass;
+        newUsernameInput.value = '';
+        newPasswordInput.value = '';
+      } else {
+        alert('Please enter both new username and password.');
+      }
+    });
+
+    
+    function loadPreferences() {
+      
+      const bgColor = localStorage.getItem('backgroundColor');
+      const fontSize = localStorage.getItem('fontSize');
+      const fontFamily = localStorage.getItem('fontFamily');
+      const themeColor = localStorage.getItem('themeColor');
+      const borderRadius = localStorage.getItem('borderRadius');
+
+      if (bgColor) {
+        bgColorInput.value = bgColor;
+        document.body.style.backgroundColor = bgColor;
+      }
+      if (fontSize) {
+        fontSizeInput.value = fontSize;
+        document.body.style.fontSize = fontSize + 'px';
+      }
+      if (fontFamily) {
+        fontFamilySelect.value = fontFamily;
+        document.body.style.fontFamily = fontFamily;
+      }
+      if (themeColor) {
+        themeColorInput.value = themeColor;
+        document.body.style.color = themeColor;
+      }
+      if (borderRadius) {
+        borderRadiusRange.value = borderRadius;
+        document.querySelectorAll('button, input, select, span').forEach(el => {
+          el.style.borderRadius = borderRadius + 'px';
+        });
+      }
+
+     
+      const loginEnabled = localStorage.getItem('enableLogin');
+      if (loginEnabled !== null) {
+        enableLoginCheckbox.checked = (loginEnabled === 'true');
+        loginFieldsDiv.style.display = enableLoginCheckbox.checked ? 'block' : 'none';
+      }
+      const username = localStorage.getItem('username');
+      const password = localStorage.getItem('password');
+      if (username) {
+        usernameInput.value = username;
+      }
+      if (password) {
+        passwordInput.value = password;
+      }
+      const accountCreation = localStorage.getItem('allowAccountCreation');
+      if (accountCreation !== null) {
+        allowAccountCreationCheckbox.checked = (accountCreation === 'true');
+      }
+    }
+
+
+    document.getElementById('themeColor').addEventListener('input', () => {
+      document.body.style.color = document.getElementById('themeColor').value;
+    });
+    document.getElementById('borderRadiusRange').addEventListener('input', () => {
+      document.querySelectorAll('button, input, select, span').forEach(el => {
+        el.style.borderRadius = document.getElementById('borderRadiusRange').value + 'px';
+      });
+    });
+
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadPreferences();
+    });
+  </script>
+</body>
+</html>

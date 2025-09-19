@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>about us</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white; 
+  }
+
+nav {
+    display: flex;
+    background-color: #54f609;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #01f029;
+    border-radius: 4px;
+  }
+
+  nav a {
+    margin-right: 100px;
+    padding: 3px;
+    background-color: #35f70a; 
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+
+
+  .container {
+    display: flex;
+    height: calc(100vh - 50px); 
+  }
+
+  
+  .left {
+    flex: 600px;
+    background-color: #e4e0e0; 
+    margin: 10px;
+     border-radius: 10px;
+  }
+
+  
+  .right {
+    flex: 600px;
+    background-color: #f0e1e1; 
+    border-radius: 10px;
+    display: flex;
+    width: -300em;
+    
+  }
+
+ 
+  @media(max-width: 768px) {
+    .container {
+      flex-direction: column;
+    }
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+  }
+
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .profile-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+
+  #profile-pic:hover {
+    border-color: #007BFF;
+  }
+  #upload-input {
+    display: none;
+  }
+  .upload-label {
+    margin-top: 8px;
+    padding: 4px 8px;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+
+  .upload-label:hover {
+    background-color: #0056b3;
+  }
+  nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #ccc;
+  }
+  #footer{
+height: 50rem; 
+    color: #007BFF;
+    background-color: #f2f5f8;
+    width: 79rem;
+    /* margin-bottom: 40%; */
+    border-radius: 10px;
+    /* margin-top: auto; */
+    /* margin-top: 800px; */
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #007BFF;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  .box {
+    background-color: #edeff2;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .box h3 {
+    margin: 10px 0 5px 0;
+  }
+
+  .box p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+  }
+  @media(max-width: 900px){
+    .container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media(max-width: 600px){
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="profile-upload">
+    <img id="profile-pic" src="company.jpg" alt="Profile Picture" />
+  </div>
+  <nav>
+  <a href="home.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="aboutus.html">About us</a>
+  <a href="contactUs.html">Contact us</a>
+  <a href="setting.html">Settings</a>
+</nav>
+</header>
+</style>
+  </div>
+</div>
+<footer id="footer">
+<img src="whatsapp.png" >whatsapp:+250 784 008 073</img><br><br>
+<img src="email.png" alt="" srcset="">Email: hajohnclaudius2018@gmail.com <br><br>
+<img src="youtube.png" alt="" srcset="">hajohnclaudius2018<br><br>
+<img src="instagram.png" alt="" srcset="">Habumugisha john claudius123<br><br>
+<img src="avx.png" alt="" srcset="">Qualification level:Education level: A2 <br><br>
+<img src="phone.png" alt="" srcset="">phone No: 0784008073
+</footer>
+</body>
+</html>

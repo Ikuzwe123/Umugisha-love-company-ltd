@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Umugisha Love Tea Company</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        } 
+       
+         header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .profile-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+
+  #profile-pic:hover {
+    border-color: #007BFF;
+  }
+  #upload-input {
+    display: none;
+  }
+  .upload-label {
+    margin-top: 8px;
+    padding: 4px 8px;
+    background-color: #f1f4f7;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+
+  .upload-label:hover {
+    background-color: #f3f3f4;
+  }
+  nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #ccc;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #fafcfe;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  .box {
+    background-color: #f4f6f8;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .box h3 {
+    margin: 10px 0 5px 0;
+  }
+
+  .box p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+  }
+  @media(max-width: 900px){
+    .container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media(max-width: 600px){
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+         nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #ccc;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #f5f8fa;
+  }
+   
+  #upload-input {
+    display: none;
+  }
+  .upload-label {
+    margin-top: 8px;
+    padding: 4px 8px;
+    background-color: #f4f7fb;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+
+  .upload-label:hover {
+    background-color: #f7f7f8;
+  }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 40px 20px;
+            background-color: #fff;
+        }
+
+        .service-card {
+            background-color: #fafafa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 300px;
+            margin: 15px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-title {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .service-description {
+            font-size: 1em;
+            color: #666;
+            line-height: 1.5;
+        }
+.profile-upload {
+    display: grid;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+  .nav {
+    display: flex;
+    background-color: #54f908;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #1aeb08;
+    border-radius: 4px;
+  }
+
+  .nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  #profile-pic:hover {
+    border-color: #01f125;
+  }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+     <header>
+  <div class="profile-upload">
+    <img id="profile-pic" src="company.jpg" alt="Profile Picture" />
+  </div>
+  <nav class="nav">
+  <a href="home.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="aboutus.html">About us</a>
+  <a href="contactUs.html">Contact us</a>
+  <a href="setting.html">Settings</a>
+</nav>
+</header>
+
+    <section class="services">
+        <div class="service-card">
+            <div class="service-title">Tea Blending &amp; Custom Flavors</div>
+            <img src="avo.seed.jpg" alt="" srcset="">
+            <div class="service-description" img src="aa.jpg.png">
+                At Umugisha Love Tea Company, we specialize in creating unique and personalized tea blends tailored to our customers' preferences. Our expert tea blenders combine high-quality leaves and natural ingredients to craft flavors that delight the senses. Whether you're interested in a calming herbal infusion or a vibrant fruity blend, we work closely with you to develop the perfect mixture that reflects your taste and style. Our custom blending services are ideal for special occasions, gifts, or establishing a signature flavor for your brand.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">Premium Tea Packaging Solutions</div>
+            <img src="images (2).jpg" alt="" srcset="">
+            <div class="service-description">
+                We offer professional packaging services designed to preserve the freshness and quality of our teas. Our packaging options include eco-friendly pouches, elegant tins, and customized labels to suit your branding needs. We understand the importance of presentation, and our packaging not only protects the product but also enhances its visual appeal. Whether you're a retailer looking for attractive packaging or a company seeking personalized gift sets, we provide flexible solutions to meet your demands.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">Fast &amp; Reliable Delivery Services</div>
+            <img src="images 1.jpg" alt="" srcset="">
+            <div class="service-description">
+                Ensuring that our customers receive their orders promptly is our top priority. We have established partnerships with trusted courier services to facilitate fast, safe, and reliable delivery across various regions. Whether you're ordering a single gift box or bulk supplies for your business, we strive to process and dispatch orders efficiently. Our delivery team is committed to maintaining the highest standards of service so that your experience with Umugisha Love Tea Company is seamless from order to arrival.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">Tea Education &amp; Tasting Events</div>
+            <img src="test.jpg" alt="" srcset="">
+            <div class="service-description">
+                We believe that enjoying tea is an art that can be enhanced through knowledge. Our company offers educational sessions, tasting events, and workshops to teach customers about different types of teas, brewing techniques, and the health benefits of various herbs. These events are perfect for tea enthusiasts, corporate gatherings, or community programs. Join us to explore the rich world of tea, discover new flavors, and deepen your appreciation for this ancient beverage.
+            </div>
+            </div>
+            <div class="service-card">
+            <div class="service-title">Expand its offerings</div>
+            <img src="expand.jpg" alt="" srcset="">
+            <div class="service-description">
+                Umugisha Love Tea Company Ltd can expand its offerings by introducing subscription boxes that provide curated monthly or quarterly tea selections with themed assortments. These boxes can include a variety of teas, brewing accessories, and related goodies to enhance the customer experience. Additionally, they can offer personalized gift sets suitable for different occasions such as birthdays, holidays, or thank-you gifts, making their products more versatile and appealing.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">company organise virtual</div>
+            <img src="company.jpg" alt="" srcset="">
+            <div class="service-description">
+                The company could also organize virtual or in-person tea tasting experiences. These events would allow customers to sample different teas while learning about their origins, flavors, and brewing techniques. Offering educational content through blogs, social media, or workshops can help deepen customer engagement and knowledge about tea. Providing personalized recommendations via online quizzes or consultations can assist customers in discovering teas that best suit their preferences, creating a more tailored shopping experience.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">In terms of community impact</div>
+            <img src="impact.png" alt="" srcset="">
+            <div class="service-description">
+              In terms of community impact, Umugisha Love Tea Ltd can support local farmers by showcasing regional teas and promoting sustainable and ethical production practices. Hosting community outreach programs, such as tea-tasting events or workshops, can foster stronger relationships within the local area. The company can also engage in fundraising initiatives, partnering with charities or schools to donate a portion of profits from specific teas or sales, demonstrating social responsibility.
+            </div>
+        </div>
+        <div class="service-card">
+            <div class="service-title">business client</div>
+            <img src="clients.jpg" alt="" srcset="">
+            <div class="service-description">
+                For business clients, the company could develop corporate tea solutions, offering bulk orders, branded teaware, and customized tea services for meetings and events. Providing catering services that feature their teas for gatherings and corporate functions can open additional revenue streams and increase brand visibility.
+            </div>
+        </div>
+ <div class="service-card">
+            <div class="service-title">Company emphasizing their commitment</div>
+            <img src="care.jpg" alt="" srcset="">
+            <div class="service-description">
+                Finally, emphasizing their commitment to sustainability and ethical sourcing will resonate with environmentally conscious consumers. Forming partnerships with local cafes, bakeries, or other small businesses can create new customer experiences and expand their reach. Ensuring that their website and services are accessible to all customers, including those with disabilities, will help the company build a broader, more inclusive customer base and reinforce its reputation as a community-focused and responsible tea brand.
+            </div>
+        </div>
+</div></section>
+
+    <footer>
+        © 2025 🔥🔥🔥Umugisha Love Tea Company. All rights reserved. 🔥🔥
+    </footer>
+
+</body></html>

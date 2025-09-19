@@ -1,0 +1,62 @@
+.id{
+color: rgb(15, 14, 14);
+padding: auto;
+width: 80em;
+height: 80em;
+font-family: 'Courier New', Courier, monospace;
+font-display: auto;
+font-size: large;
+font-style: italic;
+padding: 20px;
+}
+    body{
+    background: white;
+    color: rgb(251, 246, 246);
+    height: auto;
+    width: 100em;
+    background-color: (url);
+}
+
+#label{
+border-radius: 10px;
+color: rgb(1, 1, 1);
+height: 400px;
+width: 500px;
+
+
+}
+
+#button{
+    color: rgb(4, 4, 4);
+    border-radius: 5px;
+    border-color: blue;
+    background-color: blue;
+    padding: 10px;
+    font-size: medium; 
+    font-display: fixed; 
+
+}
+ button {
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .google {
+            background-color: #ffffff;
+            border: 1px solid #15785d;
+        }
+        .facebook {
+            background-color: #1877F2;
+            color: #fff;
+        }
+        button:hover {
+            opacity: 0.9;
+            color: #1877F2;
+        }
+    #password{
+        text-align: center;
+        text-decoration-color: black;
+    }
+    

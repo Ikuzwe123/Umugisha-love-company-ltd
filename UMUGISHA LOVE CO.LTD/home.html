@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home page</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+  }
+
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .profile-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #profile-pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+
+  #profile-pic:hover {
+    border-color: #fafbfc;
+  }
+  #upload-input {
+    display: none;
+  }
+  .upload-label {
+    margin-top: 8px;
+    padding: 4px 8px;
+    background-color: #f2f3f4;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+  }
+
+  .upload-label:hover {
+    background-color: #0952e6;
+  }
+  nav {
+    display: flex;
+    background-color: #54f609;
+    padding: 10px;
+    overflow-x: auto;
+    border-bottom: 1px solid #01f029;
+    border-radius: 4px;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #010dfa;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  .box {
+    background-color: #f2f3f4;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+
+  .box h3 {
+    margin: 10px 0 5px 0;
+  }
+
+  .box p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+  }
+  @media(max-width: 900px){ 
+    .container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media(max-width: 600px){
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="profile-upload">
+    <img id="profile-pic" src="company.jpg" alt="Profile Picture" />
+  </div>
+  <nav>
+  <a href="home.html" >Home</a>
+  <a href="services.html">Our Services</a>
+  <a href="aboutus.html">About Us</a>
+  <a href="contactUs.html">Contact Us</a>
+  <a href="setting.html">Settings</a>
+</nav>
+</header>
+<div class="container">
+  <div class="box">
+    <img src="images (4).jpg" alt="Sample Image 1" />
+  <h3>SECTION ONE: BUSINESS SUMMARY</h3>
+    <p>This business aims at planting, trading and processing of avocadoes. The business operates in Rulindo
+District, Northern Province. Through this business, the owner will produce breads, mayonnaise,
+anointing oil, and avocado seeds’ powder to be used as tea powder (amajyane) all from avocadoes</p><br>
+  </div>
+  <div class="box">
+    <img src="bb.jpg" alt="Sample Image 2" />
+    <h3>Services</h3>
+  <p>The business owner plans to expand the farm area and the number of avocadoes to increase production.
+The total cost of the business is Rwf 5,558,490. The contribution of the business owner is Rwf
+2,958,490 Rwf (53%) whereas the bank loan is Rwf 2,600,000 (47 %) to be paid back in three years.</p><br>
+  </div>
+  <div class="box">
+    <img src="aa.jpg" alt="Sample Image 3" />
+    <h3>About us</h3>
+<p>Calculations show that the business will generate net revenue of Rwf 3,193,205 for the first year and
+Rwf 6,689,156 for the second year. There is therefore no doubt that the owner will be able to pay the
+bank loan. </p>
+  </div>
+  <div class="box">
+    <img src="cld.jpg" alt="Sample Image 4" />
+    <h3> SECTION 3: BUSINESS DESCRIPTION</h3>
+    <p>
+<h3><u>3.1 Overview</u></h3> 
+ <h4><u>3.1.1. Business idea</u></h4>
+After many years working for others, the business owner thought on how to add value on avocadoes
+and initiated the business in 2018. Mr. Claudius met a company from Californian/US and they gave
+him more knowledge and details on the avocado seed and how it can be processed to come up with
+various other products and decided to start with producing tea powder from the avocado seed. Claudius
+is planning to expand the business and produce other products like mayonnaise, body lotion, soap, etc. 
+    </p>
+  </div>
+  <div class="box">
+    <img src="xz.jpg" alt="Sample Image 5"  height="40rem"/>
+    <h3> 3.1.2. Business Location</h3>
+    <p>
+This business is located in the :
+<ul>
+<li>Northern Province</li>
+<li>Rulindo District </li>
+<li>Cyungo Sector</li>
+<li>Rwiri Cell</li> 
+<li>Sove Village.</li>
+</ul>
+3.1.3 General objective
+The business aims to enhance the wellbeing of the owner through adding value of avocado and sell
+processed products at local and international markets
+    </p>
+        <h3>3.1.4 Specific Objectives</h3>
+    <p>
+The following are specific objectives of this business:
+<ol>
+<li>In 10 years, I plan to add 5 hectares of land (expand agriculture of avocado)</li> 
+<li>Start producing and selling avocado powder and body lotion at international level</li>
+<li>In 5 years, I plan to produce 50,000 packs of bread from avocado</li> 
+<li>To be certified by Rwanda Standards Board </li>
+</ol>
+</p>
+  </div>
+  <div class="box">
+    <img src="av.jpg" alt="Sample Image 6" height="40 rem"/>
+
+    </p><br><br>
+    <p>
+    4.3 Marketing strategies
+<h4><u>The following are tips of marketing strategies</u></h4>
+<ol>
+<li>ontinuous improvement of quality based on customers’ demand and preferences</li>C
+<li>Set prices based on market prices</li> 
+<li>Honesty and punctuality in delivering products to clients (timely deliver quality and quantity as
+ordered) </li>
+</ol>
+    </p><br><br>
+    <p>
+     <h2><u><i>SECTION 7: BUSINESS ATTRIBUTES IN PROMOTING YOUTH</i></u></h2> 
+This business itself is owned by a young entrepreneur. It facilitates the owner and business employees
+in improving their livelihoods; the business also provides jobs to youth; and transfer skills to youth
+who are nearby business location about production and processing of avocadoes.
+    </p><br><br>
+  </div>
+
+
+<div class="box">
+    <img src="aa.jpg" alt="Sample Image 1" />
+    <h3>SECTION 2: BUSINESS OWNER</h3>
+    <p> <u><i><b>2.1. Identification:</b></i></u><br><br>
+<ol>1. Names: HABUMUGISHA John Claudius </ol><br><br>
+<ol>2. Address:</ol>
+<li> Village :Sakara</li>
+<li>Cell : Rwiri</li>
+<li>Sector : Cyungo</li> 
+<li>District : Rulindo</li> 
+<li>Province : Northern</li>
+
+<ol>3. Telephone: 0784008073 </ol>
+<ol>4. Email: hajohnclaudius2018@gmail.com </ol>
+<ol>5. Education level: A2 </ol>
+<ol>6. Business Address: Rulindo</ol></p>
+  </div>
+  <div class="box">
+    <img src="bb.jpg" alt="Sample Image 2" />
+    <h3>Services</h3>
+  <p>The business owner plans to expand the farm area and the number of avocadoes to increase production.
+The total cost of the business is Rwf 5,558,490. The contribution of the business owner is Rwf
+2,958,490 Rwf (53%) whereas the bank loan is Rwf 2,600,000 (47 %) to be paid back in three years.</p><br>
+  </div>
+  <div class="box">
+    <img src="aa.jpg" alt="Sample Image 3" />
+    <h3>About us</h3>
+<p>Calculations show that the business will generate net revenue of Rwf 3,193,205 for the first year and
+Rwf 6,689,156 for the second year. There is therefore no doubt that the owner will be able to pay the
+bank loan. </p>
+  </div>
+</div>
+<script>
+  const uploadInput = document.getElementById('upload-input');
+  const profilePic = document.getElementById('profile-pic');
+
+  uploadInput.addEventListener('change', function() {
+    const file = this.files[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        profilePic.src = e.target.result;
+      }
+      reader.readAsDataURL(file);
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="inde.css">
+</head>
+<body div class="id">
+  <form action="" method="post"> 
+    <fieldset id="label">
+    <h1><b><i><u>LOGIN HERE</u></i></b></h1>
+    <label for="username">username:</label>
+  <input type="text" placeholder="username" required><br><br>
+     Password: <input type="password" placeholder="password" id="password" name="password"  />
+     <input type="checkbox" id="showPassword">
+     <br><br>
+    <a href="home.html"><input type="button" value="login" id="button"></a>             
+    <a href="Register.html"><input type="button" value="Create new account " id="button"><br><br></a>
+    <a href="login.html"><button>BACK</button></a><br><br>
+    <div class="buttons">
+                <a href=""><button type="button" class="google">Login in Google</button></a>
+               <a href="#"></a> <button type="button" class="facebook">Login in Facebook</button></a>
+            </div>
+
+</fieldset>
+  </form> 
+  <script>
+  document.getElementById('showPassword').addEventListener('change', function() {
+    const passwordField = document.getElementById('password');
+    if (this.checked) {
+      passwordField.type = 'text';
+    } else {
+      passwordField.type = 'password';
+    }
+  });
+</script> 
+</body>
+</html>
